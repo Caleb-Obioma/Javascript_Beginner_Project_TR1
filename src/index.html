@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <main class="flex flex-col justify-center items-center h-screen bg-gray-400">
+        <div id="cal-container" class="flex flex-col gap-12 bg-black h-[80vh] w-[25vw] rounded-4xl border-[gray] border-2 px-4 py-8">
+
+            <!-- this the calculator header section -->
+            <section id="cal-header" class="text-white text-2xl flex justify-between">
+                <i class="bi bi-list-task"></i>
+                <i class="bi bi-clock-history"></i>
+            </section>
+
+            <!-- This is the calculator display screen -->
+            <section id="cal-display">
+                <input type="text" name="" id="" class="h-14 bg-[#80808053] text-right rounded-md w-full text-white text-4xl">
+            </section>
+
+            <!-- This is the calculator button container -->
+            <section id="cal-buttons" class=" h-full flex flex-col">
+                <table class="text-2xl text-white w-full h-full flex flex-col justify-between">
+                    <tr class="w-full flex gap-4 text-center mb-10">
+                        <td class="text-center w-full bg-[#ffffff] text-black rounded-[100px] h-full">AC</td>
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">()</td>
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">%</td>
+                        <td class="text-center w-full rounded-[100px] h-full bg-[orange]">÷</td>
+                    </tr>
+                    <tr class="w-full flex gap-4 text-center mb-10">
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">7</td>
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">8</td>
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">9</td>
+                        <td class="text-center w-full rounded-[100px] h-full bg-[orange]">×</td>
+                    </tr>
+                    <tr class="w-full flex gap-4 text-center mb-10">
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">4</td>
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">5</td>
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">6</td>
+                        <td class="text-center w-full rounded-[100px] h-full bg-[orange]">–</td>
+                    </tr>
+                    <tr class="w-full flex gap-4 text-center mb-10">
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">1</td>
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">2</td>
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">3</td>
+                        <td class="text-center w-full rounded-[100px] h-full bg-[orange]">+</td>
+                    </tr>
+                    <tr class="w-full flex gap-4 text-center">
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">±</td>
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">0</td>
+                        <td class="text-center w-full bg-[gray] rounded-[100px] h-full">•</td>
+                        <td class="text-center w-full rounded-[100px] h-full bg-[orange]">=</td>
+                    </tr>
+
+                </table>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
